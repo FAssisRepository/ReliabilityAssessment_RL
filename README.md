@@ -212,11 +212,10 @@ Here, `x` corresponds to the test number and `z` corresponds to the system under
 If you use this code, dataset, or the proposed methodology in academic research, please cite the accompanying manuscript:
 ```bibtex
 @article{Assis2026,
-  author  = {Fernando A. Assis and Marcos Netto and Arnob Ghosh},
-  title   = {Accelerated Composite Reliability Assessment Using Shielded Reinforcement Learning},
-  journal = {IEEE Transactions on Power Systems},
-  year    = {2026}
-}
+	author = {Fernando A. Assis and Marcos Netto and Arnob Ghosh},
+	title = {Accelerated Composite Reliability Assessment Using Shielded Reinforcement Learning},
+	journal = {preprint, arXiv:2612.01854},
+	year = {2026},}
 ```
 
 ## Software DOI
