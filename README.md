@@ -215,7 +215,8 @@ If you use this code, dataset, or the proposed methodology in academic research,
 	author = {Fernando A. Assis and Marcos Netto and Arnob Ghosh},
 	title = {Accelerated Composite Reliability Assessment Using Shielded Reinforcement Learning},
 	journal = {preprint, arXiv:2612.01854},
-	year = {2026},}
+	year = {2026},
+}
 ```
 
 ## Software DOI
